@@ -1,5 +1,5 @@
 <h1 align="center">PixelLoop: Shortcut Topological Navigation with Pixel-Level Loops</h1>
-<h3 align="center">Accepted to IROS 2026</h3>
+<h3 align="center">Published at IEEE/RSJ IROS 2026</h3>
 
 <p align="center">
   <a href="https://arxiv.org/abs/2607.12811"><img src="https://img.shields.io/badge/arXiv-2607.12811-b31b1b" alt="arXiv"></a>
